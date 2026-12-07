@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#05060c" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="url(#yp-border)" stroke-width="2" />
+  <text
+    x="50%"
+    y="54%"
+    text-anchor="middle"
+    dominant-baseline="central"
+    fill="url(#yp-text)"
+    font-family="Space Grotesk, Inter, system-ui, sans-serif"
+    font-size="28"
+    font-weight="800"
+    letter-spacing="-1.5"
+  >
+    YP
+  </text>
+  <defs>
+    <linearGradient id="yp-border" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.9" />
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#ea580c" stop-opacity="0.8" />
+    </linearGradient>
+    <linearGradient id="yp-text" x1="12" y1="14" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="55%" stop-color="#fed7aa" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+  </defs>
+</svg>

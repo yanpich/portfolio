@@ -1,0 +1,21 @@
+{
+  "name": "Yan Pich — Full-Stack Web Developer",
+  "short_name": "Yan Pich",
+  "description": "Portfolio of Yan Pich, Full-Stack Web Developer in Phnom Penh, Cambodia specializing in React.js, Java Spring Boot, and MySQL.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#010104",
+  "theme_color": "#010104",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/images/yan-pich.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

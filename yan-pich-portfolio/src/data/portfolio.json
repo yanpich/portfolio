@@ -1,0 +1,195 @@
+{
+  "staffCard": {
+    "ropeCompany": "TP Solution",
+    "ropeRole": "FREELANCER",
+    "organization": "TP Solution",
+    "badgeLabel": "FREELANCER STAFF CARD",
+    "staffId": "TP-2026-001",
+    "name": "Yan Pich",
+    "role": "Full-Stack Web Developer",
+    "department": "Web & API Engineering",
+    "status": "Available",
+    "photo": "/images/yan-pich.jpg",
+    "location": "Phnom Penh, Cambodia",
+    "highlights": [
+      "React.js",
+      "Spring Boot",
+      "MySQL"
+    ],
+    "backTitle": "Engineering Credentials",
+    "backNotes": [
+      "Modular React.js & Tailwind CSS UI systems",
+      "Layered Java Spring Boot + JWT REST APIs",
+      "Validated MySQL schemas & DTO mapping"
+    ]
+  },
+  "profile": {
+    "name": "Yan Pich",
+    "role": "Full-Stack Web Developer",
+    "location": "Phnom Penh, Cambodia",
+    "bio": "Computer Science graduate crafting responsive React.js interfaces, secure Java Spring Boot REST APIs, and scalable MySQL database systems.",
+    "email": "yanpich154@gmail.com",
+    "phone": "+855 96 791 7453",
+    "phoneHref": "tel:+855967917453",
+    "github": "https://github.com/yanpich",
+    "githubHandle": "github.com/yanpich",
+    "typewriterRoles": [
+      "Full-Stack Web Developer",
+      "Freelancer @ TP Solution",
+      "React.js & Tailwind UI Builder",
+      "Java Spring Boot API Engineer"
+    ],
+    "languages": [
+      { "name": "Khmer", "level": "Fluent" },
+      { "name": "English", "level": "Intermediate" }
+    ]
+  },
+  "stats": [
+    { "value": "5+", "label": "Full-Stack & UI Projects" },
+    { "value": "6 Mo", "label": "Industry Internship" },
+    { "value": "3.07", "label": "Computer Science GPA" },
+    { "value": "16+", "label": "Core Technologies" }
+  ],
+  "education": [
+    {
+      "degree": "BSc in Computer Science",
+      "institution": "Royal University of Phnom Penh",
+      "period": "2022 – 2026",
+      "highlight": "GPA 3.07 / 4.0",
+      "details": "Software engineering, data structures, relational databases, and web application architecture."
+    },
+    {
+      "degree": "High School Diploma",
+      "institution": "BA Phnom High School",
+      "period": "2021",
+      "highlight": "Graduated",
+      "details": "Foundation in mathematics, logic, and analytical problem-solving."
+    }
+  ],
+  "workExperience": [
+    {
+      "role": "Frontend Developer Intern",
+      "company": "Etec Solution",
+      "duration": "3 Months",
+      "summary": "Built responsive UIs and reusable components with React.js and Tailwind CSS; integrated RESTful APIs.",
+      "tags": ["React.js", "Tailwind CSS", "REST APIs", "Component Architecture"]
+    },
+    {
+      "role": "Backend Developer Intern",
+      "company": "Etec Solution",
+      "duration": "3 Months",
+      "summary": "Developed RESTful APIs, entities, DTOs, and mappers using Java & Spring Boot; handled MySQL integration and validation.",
+      "tags": ["Java", "Spring Boot", "DTO & Mappers", "MySQL"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "cinema-booking",
+      "title": "Cinema Booking System",
+      "role": "Frontend Developer",
+      "duration": "3 Months",
+      "category": "Frontend",
+      "status": "Completed",
+      "isWip": false,
+      "featured": true,
+      "summary": "Interactive seat selection, showtime filtering, and booking flow built with modular React components.",
+      "details": "Designed an intuitive cinema reservation experience featuring real-time seat availability states, showtime and theater filtering, ticket summary calculations, and a responsive multi-step checkout flow.",
+      "stack": ["React.js", "JavaScript", "Tailwind CSS"],
+      "codeUrl": "https://github.com/yanpich",
+      "liveUrl": ""
+    },
+    {
+      "id": "travel-booking",
+      "title": "Travel Booking System",
+      "role": "Frontend Developer",
+      "duration": "3 Months",
+      "category": "Frontend",
+      "status": "Completed",
+      "isWip": false,
+      "featured": false,
+      "summary": "Tour package browsing, destination search, itineraries, and reservation UI crafted for smooth discovery.",
+      "details": "Implemented searchable destination listings, day-by-day itinerary previews, dynamic filtering by region and duration, and a streamlined booking request interface.",
+      "stack": ["React.js", "JavaScript", "Tailwind CSS"],
+      "codeUrl": "https://github.com/yanpich",
+      "liveUrl": ""
+    },
+    {
+      "id": "movieflix-api",
+      "title": "MovieFlix REST API",
+      "role": "Backend Developer",
+      "duration": "API Service",
+      "category": "Backend",
+      "status": "Completed",
+      "isWip": false,
+      "featured": true,
+      "summary": "Layered Spring Boot architecture, DTO pattern, JWT authentication, and global exception handling.",
+      "details": "Engineered a clean controller-service-repository backend with Spring Security JWT token authentication, request validation, standardized error payloads via @RestControllerAdvice, and relational persistence.",
+      "stack": ["Java", "Spring Boot", "Spring Security (JWT)", "MySQL"],
+      "codeUrl": "https://github.com/yanpich/movieflix",
+      "liveUrl": ""
+    },
+    {
+      "id": "auto-spare-part",
+      "title": "Auto Spare Part Car",
+      "role": "Full-Stack Developer",
+      "duration": "Full-Stack",
+      "category": "Full-Stack",
+      "status": "Completed",
+      "isWip": false,
+      "featured": false,
+      "summary": "Vehicle spare parts e-commerce platform with shopping cart, product search, and admin management panel.",
+      "details": "Built end-to-end product catalog browsing by vehicle make/part category, persistent cart management, order processing, and an admin dashboard for inventory and order tracking.",
+      "stack": ["PHP", "MySQL", "HTML5", "CSS3", "JavaScript"],
+      "codeUrl": "https://github.com/yanpich/Auto-Spare-Part-Car",
+      "liveUrl": ""
+    },
+    {
+      "id": "wooxtravel",
+      "title": "WooxTravel",
+      "role": "Full-Stack Developer",
+      "duration": "Full-Stack",
+      "category": "Full-Stack",
+      "status": "Live",
+      "isWip": false,
+      "featured": true,
+      "summary": "Tour reservation system and admin management portal enabling end-to-end trip booking and content control.",
+      "details": "Developed public destination pages, reservation submission workflows backed by MySQL, and a protected admin panel to manage packages, bookings, and customer inquiries.",
+      "stack": ["PHP", "MySQL", "JavaScript", "HTML5", "CSS3"],
+      "codeUrl": "https://github.com/yanpich",
+      "liveUrl": "https://yanpich.com/wooxtravel"
+    }
+  ],
+  "techStackGroups": [
+    {
+      "category": "Frontend",
+      "items": [
+        { "name": "React.js", "tag": "UI Library" },
+        { "name": "JavaScript (ES6+)", "tag": "Language" },
+        { "name": "Tailwind CSS", "tag": "Styling" },
+        { "name": "Ant Design", "tag": "UI Kit" },
+        { "name": "HTML5", "tag": "Markup" },
+        { "name": "CSS3", "tag": "Layout & Motion" }
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        { "name": "Java", "tag": "Core Language" },
+        { "name": "Spring Boot", "tag": "Framework" },
+        { "name": "Spring Security (JWT)", "tag": "Auth" },
+        { "name": "JPA / Hibernate", "tag": "ORM" },
+        { "name": "REST API", "tag": "Architecture" },
+        { "name": "PHP", "tag": "Server-Side" }
+      ]
+    },
+    {
+      "category": "Database & Tools",
+      "items": [
+        { "name": "MySQL", "tag": "Relational DB" },
+        { "name": "Git", "tag": "Version Control" },
+        { "name": "GitHub", "tag": "Collaboration" },
+        { "name": "Postman", "tag": "API Testing" }
+      ]
+    }
+  ]
+}

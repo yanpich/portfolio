@@ -1,0 +1,23 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # 1. Redirect root (/), /index.html, /portfolio (and http/www) in 1 hop to https://yanpich.com/portfolio.html
+  RewriteCond %{HTTP_HOST} ^(www\.)?yanpich\.com$ [NC]
+  RewriteCond %{THE_REQUEST} \s/+((index\.html|portfolio/?))?[\s?] [NC]
+  RewriteRule ^ https://yanpich.com/portfolio.html [R=301,L]
+
+  # 2. Force HTTPS & canonical non-www for all other requests on yanpich.com
+  RewriteCond %{HTTP_HOST} ^www\.yanpich\.com$ [NC,OR]
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP_HOST} ^(www\.)?yanpich\.com$ [NC]
+  RewriteRule ^(.*)$ https://yanpich.com/$1 [R=301,L]
+
+  # 3. Serve existing static files and directories directly (portfolio.html, assets, images, sitemap.xml, robots.txt)
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # 4. Fallback if portfolio.html is requested without a physical file, or for SPA routes like /admin
+  RewriteRule ^portfolio\.html$ index.html [L]
+  RewriteRule ^ index.html [L]
+</IfModule>

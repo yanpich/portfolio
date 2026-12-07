@@ -1,0 +1,264 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Space Grotesk", "Verdana", Geneva, Tahoma, sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --col-bg: #010104;
+  --col-bg2: #05060c;
+  --col-surface: #090b12;
+  --col-orange: #ea580c;
+  --col-orange-bright: #f97316;
+  --col-orange-soft: #fb923c;
+  --col-white: #f8fafc;
+  --col-muted: #94a3b8;
+  --col-border: #ffffff14;
+}
+
+@property --lm-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+@keyframes liquidMetalSpin {
+  to {
+    --lm-angle: 360deg;
+  }
+}
+
+@keyframes cursorBlink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes statusWipPulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.78);
+  }
+}
+
+@keyframes lanyardSway {
+  0%, 100% {
+    transform: rotate(-1.2deg);
+  }
+  50% {
+    transform: rotate(1.2deg);
+  }
+}
+
+@keyframes meteorFall {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(45deg);
+  }
+  2% {
+    opacity: 0.9;
+  }
+  8% {
+    opacity: 0.75;
+  }
+  12%, 100% {
+    opacity: 0;
+    transform: translate(75vw, 75vh) rotate(45deg);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: var(--col-bg);
+  color: #f1f5f9;
+  font-family: var(--font-body);
+}
+
+::selection {
+  background: rgba(234, 88, 12, 0.35);
+  color: #ffffff;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #010104;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #141926;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ea580c;
+}
+
+.liquid-metal-ring {
+  background: conic-gradient(
+    from var(--lm-angle, 0deg),
+    #fcf5f0 0deg,
+    #f97316 42deg,
+    #2b1208 95deg,
+    #ea580c 150deg,
+    #fcf5f0 205deg,
+    #2b1208 265deg,
+    #f97316 320deg,
+    #fcf5f0 360deg
+  );
+  animation: liquidMetalSpin 6s linear infinite;
+}
+
+.animate-cursor-blink {
+  animation: cursorBlink 1s step-end infinite;
+}
+
+.animate-wip-pulse {
+  animation: statusWipPulse 1.8s ease-in-out infinite;
+}
+
+.animate-lanyard-sway {
+  transform-origin: top center;
+  animation: lanyardSway 6.5s ease-in-out infinite;
+}
+
+.meteor-streak {
+  position: absolute;
+  top: var(--meteor-top, -10%);
+  left: var(--meteor-left, 20%);
+  height: 2px;
+  width: 150px;
+  border-radius: 9999px;
+  transform-origin: 0 50%;
+  transform: rotate(45deg);
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(255, 255, 255, 0.15) 35%, rgba(248, 250, 252, 0.9));
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+  opacity: 0;
+  animation: meteorFall var(--meteor-duration, 10s) linear var(--meteor-delay, 0s) infinite;
+}
+
+.meteor-streak.meteor-thunder {
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(234, 88, 12, 0.23) 35%, rgba(253, 186, 116, 0.96));
+  box-shadow: 0 0 12px rgba(249, 115, 22, 0.7);
+}
+
+@keyframes welcomeLoaderIn {
+  0% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes lanyardIdleSway {
+  0%, 100% {
+    transform: rotate(-0.85deg);
+  }
+  50% {
+    transform: rotate(0.85deg);
+  }
+}
+
+.animate-welcome-in {
+  animation: welcomeLoaderIn 0.65s cubic-bezier(0.2, 0.75, 0.25, 1) forwards;
+}
+
+.animate-lanyard-sway {
+  animation: lanyardIdleSway 5.5s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+@keyframes ambientOrbOne {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(28px, 26px, 0) scale(1.06);
+  }
+}
+
+@keyframes ambientOrbTwo {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-24px, -34px, 0) scale(1.06);
+  }
+}
+
+@keyframes ambientOrbThree {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(28px, 26px, 0) scale(1.12);
+  }
+}
+
+.animate-ambient-orb-1 {
+  animation: ambientOrbOne 14s ease-in-out infinite;
+}
+
+.animate-ambient-orb-2 {
+  animation: ambientOrbTwo 17.6s ease-in-out infinite;
+}
+
+.animate-ambient-orb-3 {
+  animation: ambientOrbThree 21.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-lanyard-sway,
+  .meteor-streak,
+  .animate-ambient-orb-1,
+  .animate-ambient-orb-2,
+  .animate-ambient-orb-3 {
+    animation: none;
+  }
+}
+
+@keyframes cableEnergyFlow {
+  0% {
+    stroke-dashoffset: 72;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes socketPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.22);
+    opacity: 1;
+  }
+}
+
+.animate-cable-flow {
+  animation: cableEnergyFlow 1.25s linear infinite;
+}
+
+.animate-socket-pulse {
+  animation: socketPulse 2s ease-in-out infinite;
+}
